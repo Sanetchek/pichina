@@ -1,0 +1,235 @@
+/* Archives */
+.archive-header {
+  margin: 40px 0 24px;
+}
+
+.posts-grid,
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 100px;
+}
+
+@media (max-width: 1024px) {
+
+  .posts-grid,
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+
+  .posts-grid,
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.post-card,
+.service-archive-card {
+  background: var(--white);
+  overflow: hidden;
+}
+
+.post-card__content {
+  padding: 16px;
+}
+
+.post-card__title {
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+
+.post-card__excerpt {
+  margin: 0 0 12px;
+  color: var(--dark-grey);
+}
+
+.post-card__meta {
+  font-size: 12px;
+  color: var(--medium-grey);
+}
+
+/* Services modal */
+.services-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: none;
+  justify-content: center;
+  background: var(--black, #000);
+  z-index: 1000;
+  overflow: hidden auto;
+}
+
+.services-modal[aria-hidden="false"] {
+  display: flex;
+}
+
+.services-modal__panel {
+  position: relative;
+}
+
+.services-modal__close--popup-close {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  color: var(--murble);
+}
+
+@media screen and (max-width: 768px) {
+  .services-modal__close--popup-close svg {
+    width: 34px;
+    height: 25px;
+  }
+}
+
+.services-modal__inner {
+  padding: 0;
+  color: var(--murble);
+  margin: 64px 0 90px;
+}
+
+.services-modal__inner .button.button-secondary,
+.services-modal__inner .button.button-secondary:hover {
+  background: transparent;
+  color: var(--murble);
+  border: 1px solid var(--murble);
+}
+
+.services-modal__logo .footer-logo {
+  width: auto;
+  height: 94px;
+}
+
+@media screen and (max-width: 768px) {
+  .services-modal__logo .footer-logo {
+    height: 46px;
+  }
+}
+
+.services-modal__header .header-actions {
+  margin-top: 20px;
+}
+
+@media screen and (max-width: 768px) {
+  .services-modal__header .header-actions {
+    margin-top: 0;
+  }
+}
+
+.services-modal__header .button.button-main.for-partners-btn {
+  background: var(--sea-green);
+}
+
+.services-modal__inner .qc-features__icon {
+  border: 1px solid rgba(243, 249, 247, 0.4);
+}
+
+.service-archive-link {
+  margin: 20px 0 0;
+}
+
+.services-modal__preloader {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--white);
+  opacity: 0.3;
+}
+
+.services-modal__preloader .loader {
+  width: 40px;
+  height: 40px;
+  border: 4px solid var(--black);
+  border-top: 4px solid var(--white);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+body.is-loading {
+  overflow: hidden;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.we-about-section.service-offer-section {
+  padding: 50px 0 150px;
+  border: none;
+}
+
+@media screen and (max-width: 992px) {
+  .we-about-section.service-offer-section {
+    padding: 40px 0 110px;
+  }
+}
+
+.service-offer-section .we-about-image-wrapper {
+  max-width: 396px;
+  width: 37%;
+  height: auto;
+  display: block;
+}
+
+.service-offer-section .we-about-content {
+  position: relative;
+  max-width: 705px;
+  width: 63%;
+  display: flex;
+  flex-direction: column;
+}
+
+.service-offer-section .we-about-content-inner {
+  margin-bottom: 50px;
+}
+
+.we-about-bottom.service-offer-bottom {
+  margin-top: auto;
+  margin-left: auto;
+  max-width: 602px;
+}
+
+.we-about-bottom.service-offer-bottom .we-about-bottom-large {
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 125%;
+  text-transform: uppercase;
+  color: var(--sea-green);
+  margin: 40px 0;
+}
+
+@media screen and (max-width: 768px) {
+  .we-about-bottom.service-offer-bottom .we-about-bottom-large {
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 125%;
+    text-transform: uppercase;
+    color: var(--sea-green);
+    margin: 0 0 20px;
+  }
+}
+
+.we-about-bottom.service-offer-bottom p.we-about-bottom-small {
+  font-size: 16px;
+  line-height: 150%;
+  text-align: justify;
+  font-weight: 400;
+}

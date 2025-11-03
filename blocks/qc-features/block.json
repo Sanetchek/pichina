@@ -1,0 +1,69 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "pichina/qc-features",
+	"version": "1.0.0",
+	"title": "Key Features of Our QC Service",
+	"category": "pichina",
+	"icon": "admin-tools",
+	"description": "Display key features of QC service with circular icons and descriptions.",
+	"keywords": ["qc", "quality", "features", "inspection"],
+	"textdomain": "pichina",
+	"supports": {
+		"html": false,
+		"align": ["full", "wide"]
+	},
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": "KEY FEATURES OF OUR QC SERVICE"
+		},
+		"introText": {
+			"type": "array",
+			"source": "children",
+			"selector": ".qc-features__intro",
+			"default": [
+				"Every inspection is documented with real-time photos and videos",
+				"Before any shipment, we send the client a detailed report that includes:"
+			]
+		},
+		"features": {
+			"type": "array",
+			"default": [
+				{
+					"icon": "search",
+					"title": "Visual documentation of the goods"
+				},
+				{
+					"icon": "gears",
+					"title": "Inspection findings"
+				},
+				{
+					"icon": "factory",
+					"title": "Factory comments"
+				},
+				{
+					"icon": "recommendations",
+					"title": "Action recommendations (if needed)"
+				}
+			]
+		}
+	},
+	"example": {
+		"attributes": {
+			"title": "KEY FEATURES OF OUR QC SERVICE",
+			"features": [
+				{
+					"icon": "search",
+					"title": "Visual documentation of the goods"
+				},
+				{
+					"icon": "gears",
+					"title": "Inspection findings"
+				}
+			]
+		}
+	},
+	"editorScript": "file:./edit.js",
+	"style": "file:./style.css"
+}

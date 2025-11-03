@@ -1,0 +1,309 @@
+.advantages-section {
+    position: relative;
+}
+
+.advantages-top {
+    border-top: 1px solid #929292;
+}
+
+.advantages-bottom {
+    border-bottom: 1px solid #929292;
+}
+
+@media screen and (max-width: 768px) {
+    .advantages-section {
+        overflow-x: hidden;
+        padding-top: 62px;
+    }
+
+    .advantages-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #929292;
+    }
+
+    .advantages-wrapper.advantages-top {
+        border-top: none;
+    }
+}
+
+.advantages-land {
+    position: absolute;
+    top: -273px;
+    left: 50%;
+    transform: translateX(-47%);
+    height: unset;
+    z-index: -2;
+    max-width: 1650px;
+    width: 90vw;
+    color: var(--murble);
+    pointer-events: none;
+}
+
+@media screen and (max-width: 992px) {
+    .advantages-land {
+        top: -16vw;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .advantages-land {
+        top: -4vw;
+        width: 140vw;
+    }
+}
+
+.advantages-asterisk {
+    position: absolute;
+    top: 38px;
+    left: -123px;
+    z-index: -2;
+    color: var(--olive-gin);
+    pointer-events: none;
+}
+
+@media screen and (max-width: 992px) {
+    .advantages-asterisk {
+        display: none;
+    }
+}
+
+.advantages-header {
+    padding: 115px 0 176px;
+}
+
+@media screen and (max-width: 768px) {
+    .advantages-header {
+        padding: 30px 0 70px;
+    }
+}
+
+h2.advantages-title {
+    margin: 0;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 125%;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--black);
+}
+
+@media screen and (max-width: 768px) {
+    h2.advantages-title {
+        font-weight: 700;
+        font-size: 36px;
+        line-height: 117%;
+    }
+}
+
+.advantages-intro {
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 1.3;
+    text-align: center;
+    color: var(--black);
+    margin: 80px auto 0;
+    max-width: 782px;
+}
+
+@media screen and (max-width: 768px) {
+    .advantages-intro {
+        margin: 0;
+        font-size: 16px;
+        line-height: 150%;
+        text-align: justify;
+    }
+}
+
+.advantages-grid {
+    border-top: 1px solid #929292;
+    border-bottom: 1px solid #929292;
+}
+
+@media screen and (max-width: 768px) {
+    .advantages-grid {
+        border-top: none;
+        border-bottom: none;
+    }
+}
+
+.advantages-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+@media screen and (max-width: 768px) {
+    .advantages-wrapper {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+}
+
+article.advantages-card {
+    max-width: 406px;
+    width: 100%;
+    position: relative;
+}
+
+article.advantages-card.type-text.pos-5 svg.advantages-card-link-wrapper-asterisk {
+    position: absolute;
+    bottom: 24px;
+    right: 16px;
+    color: var(--murble);
+    z-index: -1;
+    pointer-events: none;
+}
+
+@media screen and (max-width: 1200px) {
+    article.advantages-card.type-text.pos-5 svg.advantages-card-link-wrapper-asterisk {
+        display: none;
+    }
+}
+
+article.advantages-card.type-text.pos-3 svg.advantages-card-link-wrapper-asterisk {
+    display: none;
+    position: absolute;
+    bottom: -87px;
+    right: unset;
+    left: -53px;
+    color: var(--murble);
+    z-index: -1;
+    pointer-events: none;
+}
+
+@media screen and (max-width: 768px) {
+    article.advantages-card.type-text.pos-3 svg.advantages-card-link-wrapper-asterisk {
+        display: block;
+    }
+}
+
+.advantages-card-inner {
+    position: relative;
+    height: 100%;
+}
+
+.advantages-card-content {
+    padding: 24px 12px 16px 24px;
+    height: 100%;
+}
+
+@media screen and (max-width: 768px) {
+    .advantages-card-content {
+        padding: 0 10px 16px 30px !important;
+    }
+}
+
+article.advantages-card.pos-1 .advantages-card-content {
+    padding: 24px 0;
+}
+
+article.advantages-card.pos-2 .advantages-card-content {
+    padding: 0 5px 16px 20px;
+}
+
+article.advantages-card.pos-3 .advantages-card-content {
+    padding: 24px 0 0 40px;
+}
+
+article.advantages-card.pos-4 .advantages-card-content {
+    padding: 0 35px 26px 34px;
+}
+
+article.advantages-card.pos-5 .advantages-card-content {
+    padding: 24px 23px 0 26px;
+}
+
+article.advantages-card.type-image .advantages-card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: unset;
+}
+
+@media screen and (max-width: 768px) {
+    article.advantages-card.type-image.pos-2 .advantages-card-content {
+        justify-content: flex-start;
+        top: 14px;
+    }
+}
+
+h3.advantages-card-title {
+    font-weight: 500;
+    font-size: 26px;
+    line-height: 138%;
+    color: var(--black);
+    margin: 0;
+}
+
+@media screen and (max-width: 768px) {
+    h3.advantages-card-title {
+        font-size: 26px;
+        line-height: 150%;
+    }
+}
+
+.advantages-card-subtitle {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--black);
+    margin: 20px 0 0;
+}
+
+@media screen and (max-width: 768px) {
+    .advantages-card-subtitle {
+        margin: 10px 0 0;
+    }
+}
+
+.advantages-card-link-wrapper {
+    background: #202020;
+    border-radius: 30px;
+    padding: 18px;
+    width: 60px;
+    height: 60px;
+    color: #fff;
+    position: absolute;
+    bottom: 23px;
+    left: 27px;
+}
+
+@media screen and (max-width: 1200px) {
+    .advantages-card-link-wrapper {
+        display: none;
+    }
+}
+
+.advantages-card-link-wrapper.image-link-wrapper {
+    left: unset;
+    right: 12px;
+}
+
+article.advantages-card.type-image a.advantages-card-link .advantages-card-content {
+    padding-right: 80px;
+}
+
+.advantages-card-link-wrapper.white-text {
+    background: #fff;
+    color: #000;
+}
+
+.advantages-card-subtitle.white-text,
+h3.advantages-card-title.white-text {
+    color: var(--white);
+}
+
+@media screen and (max-width: 768px) {
+    article.advantages-card.type-image.pos-4 .advantages-card-content {
+        justify-content: flex-start;
+        padding: 18px 30% 0 30px !important;
+    }
+}

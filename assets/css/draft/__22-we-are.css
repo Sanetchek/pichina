@@ -1,0 +1,141 @@
+.we-about-section {
+    position: relative;
+    border-top: 1px solid #929292;
+    padding: 84px 0 117px;
+}
+
+.we-about-section::after {
+    content: '';
+    position: absolute;
+    display: block;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 395px;
+    background: var(--murble);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.we-about-top .container {
+    position: relative;
+}
+
+.we-about-top-inner {
+    display: flex;
+    gap: 24px;
+    justify-content: space-between;
+}
+
+.we-about-content {
+    position: relative;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.we-about-bottom {
+    margin-top: 42px;
+    margin-bottom: 20px;
+    min-height: 260px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.we-about-content-inner {
+    max-width: 92%;
+}
+
+@media screen and (max-width: 480px) {
+    .we-about-content-inner {
+        max-width: 100%;
+    }
+}
+
+.we-about-heading {
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 1.25;
+    text-transform: uppercase;
+    color: #04140c;
+    margin: 0 0 16px;
+}
+
+@media screen and (max-width: 768px) {
+    .we-about-heading {
+        font-size: 36px;
+    }
+}
+
+.we-about-text {
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.we-about-text p {
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: justify;
+    color: #04140c;
+    margin: 0;
+}
+
+.we-about-text p+p {
+    margin-top: 16px;
+}
+
+.we-about-asterisk {
+    position: absolute;
+    top: -8px;
+    left: -118px;
+    color: var(--murble);
+    opacity: 0.95;
+}
+
+@media screen and (max-width: 992px) {
+    .we-about-asterisk {
+        display: none;
+    }
+}
+
+.we-about-image-wrapper {
+    max-width: 429px;
+    width: 37%;
+    height: auto;
+    display: block;
+}
+
+@media screen and (max-width: 992px) {
+    .we-about-image-wrapper {
+        display: none !important;
+    }
+}
+
+.we-about-bottom-small {
+    margin: 0 0 25px;
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 1.5;
+    color: #04140c;
+}
+
+@media screen and (max-width: 768px) {
+    .we-about-bottom-small {
+        font-size: 20px;
+    }
+}
+
+.we-about-bottom-large {
+    margin: 0;
+    font-weight: var(--font-weight-semibold);
+    font-size: 36px;
+    line-height: 1.67;
+    text-transform: uppercase;
+    color: var(--sea-green);
+}
+
+@media screen and (max-width: 768px) {
+    .we-about-bottom-large {
+        font-size: 30px;
+    }
+}

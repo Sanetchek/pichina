@@ -1,0 +1,287 @@
+/* Contact Popup */
+.contact-popup {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.contact-popup[aria-hidden="false"] {
+  pointer-events: auto;
+}
+
+.contact-popup[aria-hidden="true"] .contact-popup__overlay {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.contact-popup[aria-hidden="true"] .contact-popup__panel {
+  transform: translateY(20px);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.contact-popup__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  transition: var(--transition-slow);
+}
+
+.contact-popup__panel {
+  position: relative;
+  width: min(1196px, 96%);
+  max-height: 92vh;
+  box-shadow: 0 0 60px 30px rgba(0, 0, 0, 0.03);
+  background: var(--murble);
+  overflow: hidden;
+  transform: translateY(0);
+  transition: transform var(--transition-slow), opacity var(--transition-slow);
+  pointer-events: auto;
+  padding: 10px;
+}
+
+.contact-popup__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.contact-popup__inner {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 0;
+}
+
+.contact-popup__left {
+  background: var(--black);
+  color: var(--white);
+  padding: 40px 40px 35px;
+}
+
+.contact-popup__title {
+  font-weight: 600;
+  font-size: 28px;
+  color: var(--murble);
+  margin: 0 0 6px;
+}
+
+.contact-popup__subtitle {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 18px;
+  color: #c9c9c9;
+}
+
+.contact-popup__list {
+  display: grid;
+  gap: 50px;
+  margin: 110px 0 134px;
+}
+
+.contact-popup__item {
+  display: flex;
+  gap: 27px;
+  align-items: center;
+}
+
+.contact-popup__item svg {
+  width: 24px;
+  height: 24px;
+  color: var(--murble);
+}
+
+.contact-popup__item * {
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--murble);
+  line-height: 150%;
+}
+
+address.physical-address {
+  max-width: 288px;
+  width: 100%;
+}
+
+.contact-popup__item a {
+  font-weight: 400;
+}
+
+.contact-popup__socials {
+  margin-top: 16px;
+}
+
+.contact-popup__right {
+  background: var(--murmble);
+  padding: 32px 36px;
+  min-width: 595px;
+}
+
+.contact-popup__form-title {
+  margin: 0 0 8px;
+  font-size: 24px;
+}
+
+.contact-popup__form-subtitle {
+  margin: 0 0 18px;
+  color: var(--dark-grey);
+}
+
+span.form-label {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 167%;
+  color: #8d8d8d;
+}
+
+.form-row p {
+  display: flex;
+  gap: 39px;
+}
+
+.form-subject p {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 45px 0;
+}
+
+.form-message label,
+.form-row label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+span.form-subject-label {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 143%;
+  color: var(--black);
+}
+
+.form-row label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 50%;
+}
+
+.form-message input,
+.form-row input {
+  border: none;
+  background: transparent;
+  border-bottom: 1px solid #8d8d8d;
+  padding: 0 0 11px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 143%;
+  color: #8d8d8d;
+  max-width: 100%;
+}
+
+.form-message input:focus,
+.form-row input:focus,
+.form-message input:hover,
+.form-row input:hover {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 143%;
+  color: var(--black);
+}
+
+span.form-label.filled {
+  color: var(--black);
+}
+
+.iti__search-icon {
+  right: 8px !important;
+  left: unset !important;
+}
+
+input.iti__search-input {
+  font-weight: 400;
+  font-size: 12px;
+  padding: 5px;
+}
+
+.iti__country-container {
+  bottom: 11px !important;
+}
+
+.iti__selected-dial-code {
+  font-size: 14px;
+}
+
+.wpcf7-list-item {
+  margin: 0 !important;
+}
+
+.wpcf7-list-item:nth-child(n+2) {
+  margin-left: 1rem !important;
+}
+
+span.wpcf7-list-item label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+span.wpcf7-list-item label span.wpcf7-list-item-label {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 167%;
+  color: var(--black);
+}
+
+/* Скрываем стандартный radio */
+.wpcf7-list-item input[type="radio"] {
+  display: none;
+}
+
+/* Стилизуем контейнер с текстом */
+.wpcf7-list-item-label {
+  position: relative;
+  padding-left: 24px;
+  /* место под кастомный кружочек */
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* Сам кружочек — серый по умолчанию */
+.wpcf7-list-item-label::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background-color: #ccc;
+  /* серый */
+}
+
+/* Когда выбран — кладём картинку вместо фона */
+.wpcf7-list-item input[type="radio"]:checked+.wpcf7-list-item-label::before {
+  background: url("/wp-content/themes/pichina/assets/images/sprite.svg#tick") center/contain no-repeat;
+}
+
+
+@media (max-width: 900px) {
+  .contact-popup__inner {
+    grid-template-columns: 1fr;
+  }
+}

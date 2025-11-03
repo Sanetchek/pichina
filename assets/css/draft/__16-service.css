@@ -1,0 +1,748 @@
+section.service-section {
+    margin: 115px 0;
+    overflow-x: hidden;
+}
+
+@media screen and (max-width: 768px) {
+    section.service-section {
+        margin: 40px 0 0;
+    }
+}
+
+.service-header {
+    position: relative;
+}
+
+h2.service-title {
+    font-weight: var(--font-weight-bold);
+    font-size: 48px;
+    line-height: 125%;
+    text-transform: uppercase;
+    margin: 0 0 16px;
+}
+
+@media screen and (max-width: 768px) {
+    h2.service-title {
+        margin: 0 0 20px;
+        font-size: 36px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    h2.service-title {
+        text-align: center;
+    }
+}
+
+.service-description {
+    font-weight: var(--font-weight-regular);
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: justify;
+    max-width: 397px;
+
+}
+
+.service-description p {
+    margin: 0;
+}
+
+.service-description p:nth-child(n+2) {
+    margin-top: 36px;
+}
+
+@media screen and (max-width: 768px) {
+    .service-description p:nth-child(n+2) {
+        margin-top: 20px;
+    }
+}
+
+a.service-button {
+    min-width: 170px;
+    width: max-content;
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+
+@media screen and (max-width: 768px) {
+    a.service-button {
+        position: relative;
+        right: unset;
+        bottom: unset;
+        margin-top: 20px;
+    }
+}
+
+.services-slider-container {
+    margin-top: 40px;
+    position: relative;
+}
+
+@media screen and (max-width: 768px) {
+    .services-slider-container {
+        margin-left: -30px;
+    }
+}
+
+div#servicesSlider .slick-list {
+    overflow: unset;
+    position: relative;
+    z-index: 2;
+    margin: 0 -8px;
+}
+
+#servicesSlider .slick-slide {
+    margin: 0 8px;
+}
+
+.service-card {
+    position: relative;
+}
+
+.service-card::before {
+    content: '';
+    display: block;
+    background: #202020;
+    opacity: 0.2;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
+}
+
+.service-card::after {
+    content: '';
+    display: block;
+    background: linear-gradient(180deg, rgba(4, 20, 12, 0) 0%, #000 100%);
+    opacity: 0.7;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 160px;
+    z-index: 2;
+}
+
+.service-image img {
+    width: 100%;
+}
+
+.service-card .service-content {
+    position: absolute;
+    bottom: 44px;
+    left: 0;
+    right: 0;
+    padding: 0 24px;
+    height: 88px;
+    z-index: 3;
+}
+
+.service-card h3.service-item-title {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 140%;
+    color: #fff;
+    white-space: nowrap;
+    overflow: hidden;
+    margin: 0 0 12px;
+}
+
+.service-card p.service-item-description {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: #fff;
+    margin: 0;
+    height: 48px;
+    overflow: hidden;
+}
+
+.service-card a.service-link {
+    position: absolute;
+    bottom: 132px;
+    right: 26px;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--white);
+    border-radius: 50%;
+    z-index: 3;
+}
+
+.services-slider-container button.slick-arrow {
+    background: var(--olive-gin);
+    width: 60px;
+    height: 60px;
+    border: none;
+    border-radius: 50%;
+    color: #04140C;
+    position: absolute;
+    bottom: 0;
+    z-index: 0;
+    cursor: pointer;
+}
+
+.services-slider-container button.slick-next {
+    left: -98px;
+}
+
+.services-slider-container button.slick-prev {
+    right: -98px;
+}
+
+.service-single {
+    margin-bottom: 90px;
+}
+
+.page-title.service-single-title {
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 125%;
+    text-transform: uppercase;
+    text-align: center;
+    margin: 0 0 40px;
+}
+
+/**
+ * Client Approval Block Styles
+ * Frontend and Editor Styles
+ */
+.client-approval {
+    position: relative;
+    overflow: hidden;
+}
+
+.client-approval__content {
+    display: flex;
+    position: relative;
+    z-index: 2;
+    gap: 50px;
+    justify-content: space-between;
+}
+
+/* Image Side Modifiers */
+.client-approval--image-left .client-approval__content {
+    flex-direction: row;
+}
+
+.client-approval--image-right .client-approval__content {
+    flex-direction: row-reverse;
+}
+
+@media screen and (max-width: 768px) {
+    .client-approval__content {
+        flex-direction: column !important;
+        gap: 0;
+    }
+}
+
+/* Visual Section */
+.client-approval__visual {
+    position: relative;
+    overflow: hidden;
+    max-width: 602px;
+}
+
+@media screen and (max-width: 1200px) {
+    .client-approval__visual {
+        max-width: 50%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .client-approval__visual {
+        max-width: 100%;
+    }
+}
+
+/* Editor-specific visual */
+.block-editor-page .client-approval__visual {
+    max-width: 50%;
+}
+
+.client-approval__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* Text Section */
+.client-approval__text {
+    max-width: 567px;
+    padding: 97px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    z-index: 3;
+}
+
+@media screen and (max-width: 1200px) {
+    .client-approval__text {
+        padding: 8vw 0;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .client-approval__text {
+        padding: 6vw 0;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .client-approval__text {
+        max-width: 100%;
+        padding: 40px 0;
+    }
+}
+
+/* Editor-specific text section */
+.block-editor-page .client-approval__text {
+    flex: 0 0 50%;
+    max-width: 50%;
+    padding: 97px 0;
+}
+
+.client-approval__title {
+    margin: 0 0 16px;
+    font-weight: 500;
+    font-size: 26px;
+    line-height: 138%;
+    text-transform: uppercase;
+    color: var(--sea-green, #83b59a);
+}
+
+@media screen and (max-width: 992px) {
+    .client-approval__title {
+        font-size: 20px;
+    }
+}
+
+/* Editor-specific title */
+.client-approval__description {
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.client-approval__description p {
+    margin: 0;
+    font-weight: 275;
+    font-size: 24px;
+    line-height: 133%;
+}
+
+@media screen and (max-width: 992px) {
+    .client-approval__description p {
+        font-size: 16px;
+    }
+}
+
+/* Editor-specific description */
+.block-editor-page .client-approval__description {
+    margin-bottom: 20px;
+}
+
+/* Button */
+.client-approval__button {
+    margin-top: auto;
+}
+
+/* Popup close button styles */
+.client-approval--image-left .client-approval__btn {
+    display: flex;
+    width: max-content;
+    margin-left: auto;
+}
+
+.button.button-secondary.client-approval__btn:hover {
+    background: transparent;
+}
+
+/* Editor Styles */
+.client-approval-block-editor {
+    padding: 0;
+    background: #f9f9f9;
+    margin: 20px 0;
+}
+
+.client-approval-preview {
+    display: flex !important;
+}
+
+.client-approval-preview .image-preview {
+    flex: 0 0 60% !important;
+    background: #f0f0f0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 400px !important;
+    position: relative !important;
+}
+
+.client-approval-preview .text-preview {
+    flex: 0 0 40% !important;
+    background: #fff !important;
+    padding: 40px 30px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+}
+
+.client-approval-preview .preview-title {
+    margin-top: 0 !important;
+    color: #90EE90 !important;
+    font-size: 1.4em !important;
+    text-transform: uppercase !important;
+    font-weight: bold !important;
+    line-height: 1.2 !important;
+    margin-bottom: 20px !important;
+}
+
+.client-approval-preview .preview-description {
+    margin-bottom: 30px !important;
+    line-height: 1.6 !important;
+    font-size: 0.95em !important;
+}
+
+.client-approval-preview .preview-button {
+    display: inline-block !important;
+    padding: 12px 24px !important;
+    border: 2px solid #000 !important;
+    background: transparent !important;
+    text-decoration: none !important;
+    border-radius: 8px !important;
+    cursor: pointer !important;
+    font-size: 0.9em !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    align-self: flex-start !important;
+}
+
+/**
+ * Goods Inspection Process Block Styles
+ * Frontend and Editor Styles
+ */
+
+.wp-block-pichina-inspection-process {
+    margin: 0;
+    padding: 0;
+}
+
+.inspection-process {
+    position: relative;
+    overflow: hidden;
+    padding-bottom: 124px;
+}
+
+.inspection-process__content {
+    display: flex;
+    position: relative;
+    z-index: 2;
+    gap: 47px;
+}
+
+/* Text Section */
+.inspection-process__text {
+    flex: 1;
+    position: relative;
+}
+
+.inspection-process__title {
+    margin: 0 0 16px;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 125%;
+    text-transform: uppercase;
+}
+
+@media screen and (max-width: 768px) {
+    .inspection-process__title {
+        font-size: 36px;
+    }
+}
+
+.inspection-process__description {
+    margin-bottom: 40px;
+}
+
+.inspection-process__description p {
+    margin: 0;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    text-align: justify;
+}
+
+.inspection-process__description p:last-child {
+    margin-bottom: 0;
+}
+
+.inspection-process__btn {
+    display: flex !important;
+    width: max-content;
+    margin-left: auto;
+}
+
+.button.button-secondary.inspection-process__btn:hover {
+    background: transparent;
+}
+
+/* Visual Section */
+.inspection-process__visual {
+    flex: 1;
+    position: relative;
+    max-width: 570px;
+}
+
+@media screen and (max-width: 992px) {
+    .inspection-process__visual {
+        display: none;
+    }
+}
+
+.inspection-process__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* Editor Specific Styles */
+.block-editor-block-list__layout .inspection-process {
+    margin: 20px 0;
+}
+
+/* Block Editor Preview Styles */
+.inspection-process-preview h3 {
+    margin-top: 0;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.inspection-process-preview a {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 2px solid #000;
+    background: transparent;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.inspection-process-preview a:hover {
+    background: #000;
+    color: #fff;
+}
+
+/* Enhanced Editor Preview Styles */
+.inspection-process-preview {
+    display: flex;
+    gap: 20px;
+    min-height: 200px;
+    align-items: stretch;
+}
+
+.inspection-process-text-preview {
+    flex: 1;
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.inspection-process-image-preview {
+    flex: 1;
+    background: #f0f0f0;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 200px;
+}
+
+.inspection-process-image-preview img {
+    max-width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.inspection-process-image-info {
+    text-align: center;
+    color: #666;
+    font-size: 0.8em;
+    margin-top: 10px;
+}
+
+.inspection-process-no-image {
+    text-align: center;
+    color: #999;
+    font-style: italic;
+    font-size: 0.9em;
+}
+
+.inspection-process-no-image-icon {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+/* Full Width Support */
+.inspection-process.alignfull {
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    max-width: 100vw;
+    width: 100vw;
+}
+
+.inspection-process.alignwide {
+    margin-left: calc(50% - 45vw);
+    margin-right: calc(50% - 45vw);
+    max-width: 90vw;
+    width: 90vw;
+}
+
+/**
+ * Key Features of Our QC Service Block Styles
+ * Frontend and Editor Styles
+ */
+
+.qc-features {
+    padding: 0 0 124px;
+    position: relative;
+}
+
+.qc-features__content {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Title */
+.qc-features__title {
+    margin: 0 0 38px;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 125%;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--sea-green);
+}
+
+@media screen and (max-width: 768px) {
+    .qc-features__title {
+        font-size: 36px;
+    }
+}
+
+/* Introduction Text */
+.qc-features__intro {
+    margin-bottom: 55px;
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 129%;
+    text-align: center;
+}
+
+.qc-features__intro p {
+    margin: 0;
+}
+
+.qc-features__intro p:first-child {
+    color: var(--sea-green);
+}
+
+/* Features List */
+.qc-features__list {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+/* Feature Item */
+.qc-features__item {
+    width: calc((100% - 48px) / 4);
+    display: flex;
+    flex-direction: column;
+}
+
+@media screen and (max-width: 1200px) {
+    .qc-features__item {
+        width: calc((100% - 16px) / 2);
+        align-items: center;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .qc-features__item {
+        width: 100%;
+    }
+}
+
+/* Feature Icon */
+.qc-features__icon {
+    height: 100%;
+    min-height: 290px;
+    border: 1px solid rgb(0 0 0 / 40%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    transition: all 0.3s ease;
+    position: relative;
+    flex-direction: column;
+    padding: 50px 0;
+}
+
+@media screen and (max-width: 1200px) {
+    .qc-features__icon {
+        width: 293px;
+    }
+}
+
+.qc-features__icon-fallback {
+    display: none;
+    height: 50px;
+    font-size: 8px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1;
+}
+
+/* Feature Text */
+.qc-features__text {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 150%;
+    text-align: center;
+    padding: 0 22px;
+}
+
+/* Editor Styles */
+.qc-features-preview .qc-features__icon {
+    min-height: auto;
+}
+
+.qc-features-preview .qc-features__icon img {
+    width: 40px;
+}
+
+.qc-features-preview .qc-features__text {
+    font-size: 16px;
+}

@@ -1,0 +1,64 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "pichina/client-approval",
+	"version": "1.0.0",
+	"title": "Client Approval",
+	"category": "pichina",
+	"icon": "admin-tools",
+	"description": "Display client approval section with image and text, with option to choose image side.",
+	"keywords": ["approval", "client", "transparency", "quality"],
+	"textdomain": "pichina",
+	"supports": {
+		"html": false,
+		"align": ["full", "wide"]
+	},
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": "FULL CLIENT APPROVAL BEFORE PROCEEDING"
+		},
+		"description": {
+			"type": "string",
+			"default": "We do not proceed to shipping without written confirmation from the client on the inspection results. No surprises, no mistakes – full transparency."
+		},
+		"buttonText": {
+			"type": "string",
+			"default": "Back to services"
+		},
+		"buttonUrl": {
+			"type": "string",
+			"default": "/services"
+		},
+		"imageId": {
+			"type": "number",
+			"default": 0
+		},
+		"imageAlt": {
+			"type": "string",
+			"default": ""
+		},
+		"imageUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"imageSide": {
+			"type": "string",
+			"default": "left",
+			"enum": ["left", "right"]
+		},
+		"usePopupClose": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"example": {
+		"attributes": {
+			"title": "FULL CLIENT APPROVAL BEFORE PROCEEDING",
+			"buttonText": "Back to services",
+			"imageSide": "left"
+		}
+	},
+	"editorScript": "file:./edit.js",
+	"style": "file:./style.css"
+}

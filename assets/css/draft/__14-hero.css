@@ -1,0 +1,175 @@
+/* Hero Section Styles */
+.hero-section {
+    position: relative;
+    min-height: 1233px;
+    display: flex;
+    overflow: hidden;
+}
+
+@media (max-width: 992px) {
+    .hero-section {
+        min-height: 1024px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 800px;
+    }
+}
+
+
+/* Background Image */
+.hero-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.hero-background picture {
+    height: 100%;
+}
+
+.hero-background picture img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+.hero-bg-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Hero Content */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 185px 0 80px;
+}
+
+@media (max-width: 768px) {
+    .hero-content {
+        padding: 104px 0 40px;
+    }
+
+    .hero-content .container {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+.hero-content .container {
+    position: relative;
+    height: 100%;
+}
+
+.hero-text-content {
+    max-width: 659px;
+    margin: 0;
+}
+
+.hero-content.container {
+    position: relative;
+}
+
+/* Welcome Text */
+.hero-welcome {
+    font-weight: var(--font-weight-regular);
+    font-size: 47px;
+    color: var(--sea-green);
+    margin: 0 0 27px;
+}
+
+@media (max-width: 768px) {
+    .hero-welcome {
+        font-size: 22px;
+        line-height: 1.45;
+        margin-bottom: 20px;
+    }
+}
+
+/* Main Title */
+.hero-title {
+    font-weight: var(--font-weight-semibold);
+    font-size: 52px;
+    line-height: 1.14;
+    text-transform: uppercase;
+    text-align: justify;
+    color: var(--black);
+    margin: 0;
+    position: relative;
+}
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 32px !important;
+        line-height: 1.31 !important;
+        text-align: unset !important;
+    }
+}
+
+/* Hero Link Button */
+.hero-link {
+    background: 0 0;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--black);
+    text-transform: capitalize;
+    vertical-align: bottom;
+    margin-left: 10px;
+    display: flex;
+    width: max-content;
+    position: absolute;
+    bottom: 0;
+    left: calc(100% - 160px);
+}
+
+@media (max-width: 768px) {
+    .hero-link {
+        position: relative;
+        bottom: unset;
+        left: unset;
+        margin-top: 20px;
+        margin-left: 0;
+    }
+}
+
+/* Values Badge */
+.hero-values-badge {
+    position: absolute;
+    bottom: 178px;
+    right: 0;
+    z-index: 3;
+}
+
+@media (max-width: 768px) {
+    .hero-values-badge {
+        position: relative;
+        bottom: unset;
+        right: unset;
+        margin-top: auto;
+    }
+}
+
+.skip-link:hover {
+    color: var(--black);
+}
+
+.skip-link svg {
+    fill: var(--black);
+}
+
+@media (max-width: 768px) {
+    .skip-link svg {
+        width: 100px;
+        height: 100px;
+    }
+}

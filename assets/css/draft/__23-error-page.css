@@ -1,0 +1,130 @@
+/* Error Page */
+.error-page {
+  position: relative;
+  padding: 120px 0 140px;
+  overflow: hidden;
+}
+
+.error-page__container {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.error-page__content {
+  position: relative;
+  z-index: 2;
+}
+
+.error-page__code {
+  font-weight: var(--font-weight-black);
+  font-size: 160px;
+  line-height: 1;
+  letter-spacing: -2px;
+  color: var(--sea-green);
+  margin: 0 0 8px;
+}
+
+.error-page__title {
+  font-weight: var(--font-weight-semibold);
+  font-size: 52px;
+  line-height: 1.14;
+  text-transform: uppercase;
+  color: var(--black);
+  margin: 0 0 16px;
+}
+
+.error-page__subtitle {
+  font-weight: var(--font-weight-regular);
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--black);
+  opacity: 0.8;
+  margin: 0 0 28px;
+}
+
+.error-page__actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin: 0 0 28px;
+}
+
+.error-page__search {
+  max-width: 460px;
+}
+
+.error-page__quicklinks {
+  margin-top: 18px;
+}
+
+.error-page__links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 22px;
+}
+
+@media (max-width: 480px) {
+  .error-page__links {
+    justify-content: center;
+  }
+}
+
+.error-page__links a {
+  color: var(--black);
+  text-decoration: underline;
+}
+
+.error-page__links a:hover {
+  color: var(--sea-green);
+}
+
+.error-page__visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.error-page__asterisk {
+  transform-origin: center;
+  animation: rotateLeft 18s linear infinite;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .error-page {
+    padding: 0 0 110px;
+  }
+
+  .error-page__container {
+    grid-template-columns: 1fr;
+  }
+
+  .error-page__visual {
+    display: none;
+  }
+
+  .error-page__code {
+    font-size: 120px;
+  }
+
+  .error-page__title {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 640px) {
+  .error-page__code {
+    font-size: 88px;
+  }
+
+  .error-page__title {
+    font-size: 34px;
+    text-transform: none;
+  }
+}

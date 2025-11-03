@@ -1,0 +1,64 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "pichina/inspection-process",
+	"version": "1.0.0",
+	"title": "Goods Inspection Process",
+	"category": "pichina",
+	"icon": "admin-tools",
+	"description": "Display the goods inspection process with text content and image.",
+	"keywords": ["inspection", "quality", "process", "qc"],
+	"textdomain": "pichina",
+	"supports": {
+		"html": false,
+		"align": ["full", "wide"]
+	},
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": "GOODS INSPECTION PROCESS (QC)"
+		},
+		"description": {
+			"type": "array",
+			"source": "children",
+			"selector": ".inspection-process__description",
+			"default": [
+				"Our quality control is not just a technical stage - it's one of the core tools for maintaining high standards, on-site reliability, and peace of mind for the client.",
+				"Every product we handle - whether small or large - undergoes a structured and comprehensive inspection process, carried out exclusively by our professional in-house QC team.",
+				"Our team visits the factories, conducts physical inspections on-site, documents everything, and maintains full coordination with the client - in real time."
+			]
+		},
+		"buttonText": {
+			"type": "string",
+			"default": "Back to services"
+		},
+		"buttonUrl": {
+			"type": "string",
+			"default": "/services"
+		},
+		"imageId": {
+			"type": "number",
+			"default": 0
+		},
+		"imageAlt": {
+			"type": "string",
+			"default": ""
+		},
+		"imageUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"usePopupClose": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"example": {
+		"attributes": {
+			"title": "GOODS INSPECTION PROCESS (QC)",
+			"buttonText": "Back to services"
+		}
+	},
+	"editorScript": "file:./edit-with-media.js",
+	"style": "file:./style.css"
+}

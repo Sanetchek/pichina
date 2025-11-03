@@ -1,0 +1,132 @@
+.theme-settings {
+    max-width: 600px;
+}
+
+.theme-settings h1 {
+    margin-bottom: 20px;
+}
+
+.theme-settings .form-table th {
+    width: 200px;
+}
+
+.logo-upload-container {
+    margin-bottom: 15px;
+}
+
+.logo-preview {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.logo-image-container {
+    position: relative;
+    display: inline-block;
+    width: max-content;
+}
+
+.logo-preview img {
+    display: block;
+    max-width: 150px;
+    height: auto;
+}
+
+.remove-logo-x {
+    position: absolute;
+    top: -15px;
+    right: -20px;
+    width: 24px;
+    height: 24px;
+    background: #dc3232;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 0;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: all 0.2s ease;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.remove-logo-x:hover {
+    background: #c92626;
+    transform: scale(1.1);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+.logo-upload-container .button {
+    margin-right: 10px;
+}
+
+.logo-upload-container .upload-logo {
+    background: #0073aa;
+    border-color: #0073aa;
+    color: #fff;
+}
+
+.logo-upload-container .upload-logo:hover {
+    background: #005a87;
+    border-color: #005a87;
+    color: #fff;
+}
+
+.shortcodes-info {
+    margin-bottom: 30px;
+}
+
+.shortcodes-info h3 {
+    margin-top: 0;
+    color: #0073aa;
+}
+
+.shortcodes-info code {
+    background: #fff;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: monospace;
+}
+
+/* Theme Settings → Post Types separator (non-clickable label + grouping) */
+#toplevel_page_pichina-general-settings .wp-submenu a[href="admin.php?page=pichina-separator-post-types"] {
+    pointer-events: none;
+    cursor: default;
+    color: #646970;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    opacity: 0.95;
+    margin-top: 8px;
+    padding: 8px 0 6px;
+    font-size: 11px;
+    text-align: center;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    grid-template-columns: 1fr max-content 1fr;
+}
+
+#toplevel_page_pichina-general-settings .wp-submenu a[href="admin.php?page=pichina-separator-post-types"]::before,
+#toplevel_page_pichina-general-settings .wp-submenu a[href="admin.php?page=pichina-separator-post-types"]::after {
+    content: "";
+    color: #c3c4c7;
+    height: 1px;
+    background-color: #c3c4c7;
+    font-weight: 400;
+    margin: 0 6px;
+}
+
+#toplevel_page_pichina-general-settings .wp-submenu a[href="admin.php?page=pichina-separator-post-types"]:hover {
+    color: #646970;
+}
+
+/* Visually group CPT links under the label */
+#toplevel_page_pichina-general-settings .wp-submenu a[href^="edit.php?post_type="] {
+    margin-left: 8px;
+    padding-left: 16px;
+    border-left: 2px solid #e2e4e7;
+}

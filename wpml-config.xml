@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wpml-config>
+    <admin-texts>
+        <key name="pichina_general_options">
+            <key name="facebook_url" />
+            <key name="instagram_url" />
+            <key name="youtube_url" />
+            <key name="tiktok_url" />
+
+            <key name="header_logo" />
+            <key name="for_partners_text" />
+            <key name="for_partners_link" />
+
+            <key name="footer_logo" />
+            <key name="footer_subtitle" />
+            <key name="contact_us_text" />
+            <key name="contact_us_link" />
+            <key name="copyright_text" />
+
+            <key name="phone_number" />
+            <key name="email_address" />
+            <key name="physical_address" />
+
+            <key name="popup_title" />
+            <key name="popup_subtitle" />
+            <key name="contact_form_shortcode" />
+        </key>
+    </admin-texts>
+</wpml-config>
+
+
